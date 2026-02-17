@@ -1,0 +1,393 @@
+/* BridalLive Sync Admin Styles */
+
+.bridallive-wrap {
+    background: #f5f5f5;
+    margin: 20px 0 0 -20px;
+    padding: 0;
+}
+
+.bridallive-wrap h1 {
+    background: #fff;
+    padding: 20px 30px;
+    margin: 0 0 30px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.bridallive-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px 30px;
+}
+
+/* Card Styles */
+.bridallive-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.bridallive-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #fafafa;
+}
+
+.bridallive-card-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.bridallive-card-body {
+    padding: 25px;
+}
+
+/* Status Indicators */
+.bridallive-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.bridallive-status .dashicons {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.bridallive-status-connected {
+    background: #d4edda;
+    color: #155724;
+}
+
+.bridallive-status-disconnected {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* Form Styles */
+.bridallive-card-body .form-table th {
+    padding: 20px 10px 20px 0;
+    font-weight: 600;
+}
+
+.bridallive-card-body .form-table td {
+    padding: 20px 10px;
+}
+
+.bridallive-card-body .regular-text {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: border-color 0.2s;
+}
+
+.bridallive-card-body .regular-text:focus {
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.bridallive-card-body .description {
+    margin-top: 8px;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Actions */
+.bridallive-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bridallive-actions .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.bridallive-actions .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+/* Messages */
+.bridallive-message {
+    margin-top: 20px;
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.bridallive-message.success {
+    background: #d4edda;
+    border-left: 4px solid #28a745;
+    color: #155724;
+}
+
+.bridallive-message.error {
+    background: #f8d7da;
+    border-left: 4px solid #dc3545;
+    color: #721c24;
+}
+
+.bridallive-message.warning {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    color: #856404;
+}
+
+.bridallive-message.info {
+    background: #d1ecf1;
+    border-left: 4px solid #17a2b8;
+    color: #0c5460;
+}
+
+/* Loading States */
+.bridallive-loading {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.bridallive-loading p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Designer List */
+.bridallive-designers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.bridallive-designer-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 20px;
+    background: #fafafa;
+    transition: all 0.2s;
+}
+
+.bridallive-designer-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-color: #2271b1;
+}
+
+.bridallive-designer-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #23282d;
+    margin-bottom: 15px;
+}
+
+.bridallive-designer-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #666;
+}
+
+.bridallive-designer-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bridallive-designer-meta-item .dashicons {
+    color: #2271b1;
+    font-size: 16px;
+}
+
+.bridallive-sync-options {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.bridallive-sync-option {
+    margin-bottom: 10px;
+}
+
+.bridallive-sync-option label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.bridallive-sync-option input[type="checkbox"] {
+    margin: 0;
+}
+
+.bridallive-interval-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    margin-left: 24px;
+}
+
+.bridallive-interval-group input[type="number"] {
+    width: 80px;
+    padding: 4px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.bridallive-designer-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.bridallive-designer-actions .button {
+    flex: 1;
+    justify-content: center;
+}
+
+/* Schedules Table */
+.bridallive-schedules-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.bridallive-schedules-table th {
+    background: #fafafa;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #e0e0e0;
+    color: #23282d;
+}
+
+.bridallive-schedules-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.bridallive-schedules-table tr:hover {
+    background: #fafafa;
+}
+
+.bridallive-schedule-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.bridallive-schedule-status.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.bridallive-schedule-status.paused {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.bridallive-schedule-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.bridallive-schedule-actions .button {
+    padding: 4px 8px;
+    font-size: 12px;
+    height: auto;
+}
+
+/* No Data State */
+.bridallive-no-data {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+.bridallive-no-data .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: #ccc;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .bridallive-wrap {
+        margin-left: -10px;
+    }
+    
+    .bridallive-container {
+        padding: 0 15px 15px;
+    }
+    
+    .bridallive-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .bridallive-designers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .bridallive-actions {
+        flex-direction: column;
+    }
+    
+    .bridallive-actions .button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bridallive-designer-card {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Spinner Override */
+.bridallive-loading .spinner {
+    float: none;
+    margin: 0 auto;
+}
